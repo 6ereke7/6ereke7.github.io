@@ -20,7 +20,7 @@ export function Projects() {
       </div>
       <div className="projects-grid">
         {projects.map((project) => (
-          <article className="card project-card" key={project.id}>
+          <article className="card project-card fx-view" key={project.id}>
             <img
               src={project.imageUrl}
               alt={project.imageAlt}

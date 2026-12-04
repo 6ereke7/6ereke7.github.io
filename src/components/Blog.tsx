@@ -15,7 +15,7 @@ export function Blog() {
         {posts.map((post) => {
           const readingTime = getReadingTimeMinutes(post);
           return (
-            <article className="card blog-card" key={post.id}>
+            <article className="card blog-card fx-view" key={post.id}>
               <h3>
                 <Link to={`/blog/${post.slug}`}>{post.title}</Link>
               </h3>

@@ -11,7 +11,7 @@ export function Skills() {
       </div>
       <div className="skills-grid">
         {skillGroups.map((group) => (
-          <article className="card skill-card" key={group.title}>
+          <article className="card skill-card fx-view" key={group.title}>
             <h3>{group.title}</h3>
             <ul>
               {group.items.map((item) => {
